@@ -1,0 +1,33 @@
+{
+  "username": "SimpleAnarchist",
+  "name": "BORAN",
+  "role": "COMPUTER VISION & AI DEVELOPER",
+  "theme": "ice-blue",
+  "avatar": "monogram",
+  "avatar_url": "https://avatars.githubusercontent.com/u/68440483?v=4",
+  "email": "boranakca@hotmail.com",
+  "about": [
+    {"title": "Computer vision / deep learning", "detail": "Gerçek zamanlı nesne algılama, YOLO ve OpenCV"},
+    {"title": "Model engineering", "detail": "CNN, özel veri setleri, eğitim ve performans optimizasyonu"},
+    {"title": "Real-time systems", "detail": "ROI, nesne takibi, FPS ve gecikme ölçümü"},
+    {"title": "Hardware integration", "detail": "Arduino, Python ve CUDA tabanlı GPU hızlandırma"}
+  ],
+  "stack": [
+    {"name": "Python", "tag": "PY", "color": "#3776ab"},
+    {"name": "OpenCV", "tag": "CV", "color": "#4f80e7"},
+    {"name": "PyTorch", "tag": "PT", "color": "#ee4c2c"},
+    {"name": "YOLO", "tag": "YO", "color": "#16b8c5"},
+    {"name": "NumPy", "tag": "NP", "color": "#4b8bbe"},
+    {"name": "CUDA", "tag": "GPU", "color": "#76b900"},
+    {"name": "Arduino", "tag": "AR", "color": "#00979d"},
+    {"name": "Git", "tag": "GIT", "color": "#f05032"},
+    {"name": "VS Code", "tag": "VS", "color": "#007acc"},
+    {"name": "Linux", "tag": "LX", "color": "#e0b94e"},
+    {"name": "C", "tag": "C", "color": "#7788a9"}
+  ],
+  "projects": [
+    {"name": "YOLOv8 Fish Detection", "repo": "YOLOv8-Fish-Detection", "description": "Gerçek zamanlı balık algılama ve Arduino entegrasyonu", "tags": ["Python", "YOLOv8", "OpenCV"]},
+    {"name": "Metin2 TikTikBot", "repo": "metin2-tiktikbot", "description": "Python tabanlı ekran analizi ve otomasyon projesi", "tags": ["Python", "Computer Vision"]}
+  ],
+  "learning": ["Derin öğrenme mimarileri", "Nesne takibi ve ANPR", "Production ML sistemleri", "Açık kaynak ve CV araştırmaları"]
+}
